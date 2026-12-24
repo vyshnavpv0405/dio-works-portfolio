@@ -1,91 +1,51 @@
-# Dio Works — Vyshnav P V Portfolio
+# Dio Works — Vyshnav P V
 
-Personal portfolio website for **Vyshnav P V** (`Dio Works`), an aspiring digital marketing and performance marketing professional based in **Kerala, India**, developing practical skills in digital marketing, graphic design, and short-form video editing.
+**Digital marketing & creative portfolio | Kerala, India**
 
-> **“Creative thinking meets digital strategy.”**
+I’m building toward a career as a marketing-focused creative specialist, combining customer-facing electronics retail experience with ongoing diploma training in graphic design, video editing and digital marketing.
 
-Live Site: https://vyshnavpv0405.github.io/dio-works-portfolio/  
-Repository: https://github.com/vyshnavpv0405/dio-works-portfolio
+[Explore the live portfolio](https://vyshnavpv0405.github.io/dio-works-portfolio/) · [View GitHub profile](https://github.com/vyshnavpv0405) · [Download CV](https://vyshnavpv0405.github.io/dio-works-portfolio/Vyshnav-PV-Dio-Works-CV.pdf)
 
----
+![Dio Works visual identity concept](public/images/brand-identity.jpg)
 
-## Transparency Principle
+## Portfolio focus
 
-Every project currently showcased is clearly marked as a **Practice Project**, **Concept Project**, or **Strategy Case Study**. No clients, campaign results, revenue, engagement stats, certifications, or experience have been fabricated.
+| Area | What's included |
+| --- | --- |
+| Marketing | Instagram content strategy, WhatsApp inquiry flow and SEO/competitor research briefs |
+| Graphic design | Poster, brochure and visual identity concepts |
+| Video | Short-form and product launch storyboard concepts |
+| Learning | Current skills and roadmap toward paid advertising, analytics and conversion tracking |
 
-## Features & Sections
+These are concept mockups and learning briefs, not client campaigns. Listed project deliverables are intended scope unless independently documented. No client outcomes, spend, conversions, qualifications or certifications are claimed without evidence.
 
-1. **Home** — Strong brand introduction, tagline, honest stage summary, and direct CV download.
-2. **About Me** — Learning journey, Dio Works philosophy, and roadmap toward Performance Marketing.
-3. **Skills & Roadmap** — Filterable categories clearly separating current learning areas (**Digital Marketing**, **Graphic Design**, **Video Editing**) from **Future Specializations** (Meta Ads, Google Ads, GA4, GTM, Conversion Tracking, Automation, AI Marketing).
-4. **Graphic Design** — Showcase of minimalist posters, tri-fold brochure layout, visiting cards, and Dio Works visual identity.
-5. **Digital Marketing** — Research-first case studies (30-day Instagram content strategy, WhatsApp inquiry flow, SEO & competitor audit framework).
-6. **Video Editing** — Short-form Reel/promo editing concepts with a 4-beat vertical workflow breakdown.
-7. **Projects Archive** — Unified filterable catalog opening detailed case study modals (Objective, Intended Audience, Process, Deliverables, Tools, Honest Takeaways).
-8. **Certifications** — Honest upcoming/in-progress credential tracker ready for verified certificates and links.
-9. **Resume / CV** — Single-page preview and downloadable PDF (`public/Vyshnav-PV-Dio-Works-CV.pdf`).
-10. **Contact** — Validated contact form (honest static-host draft/copy flow with optional Formspree endpoint) + editable social links.
+## Current development
 
-## Tech Stack
+- Ongoing diploma: graphic design, video editing and digital marketing.
+- Canva and WhatsApp marketing coursework completed; Adobe InDesign fundamentals in progress.
+- Next focus: Google Ads, Meta Ads, GA4, Google Tag Manager and conversion tracking.
 
-- **React 19** + **TypeScript**
-- **Vite 8** (`base: '/dio-works-portfolio/'`)
-- **Tailwind CSS v4**
-- **Lucide React** icons
-- Custom CSS scroll-reveal animations (`IntersectionObserver`) with `prefers-reduced-motion` support
-- Deployed via **GitHub Pages** (`gh-pages` branch)
+## Portfolio build
 
-## Project Structure
+React, TypeScript, Vite, Tailwind CSS and Lucide icons. The public site is deployed from the `gh-pages` branch.
 
-```text
-dio-works-portfolio/
-├── public/
-│   ├── favicon.svg
-│   ├── Vyshnav-PV-Dio-Works-CV.pdf
-│   └── images/                  # Optimized studio mockups (.jpg)
-├── src/
-│   ├── components/              # Section & UI components
-│   ├── data/
-│   │   ├── siteConfig.ts        # Edit contact info, email, social links, form endpoint
-│   │   ├── skills.ts            # Current skills + future roadmap
-│   │   ├── projects.ts          # Practice/concept project case studies
-│   │   └── certifications.ts    # Add verified certificates here
-│   ├── hooks/
-│   │   └── useReveal.ts         # Lightweight IntersectionObserver reveal hook
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-├── index.html                   # SEO + Open Graph + Twitter metadata
-├── vite.config.ts
-└── package.json
-```
-
-## Updating Your Personal Details
-
-All editable content lives under `src/data/`:
-
-- **Social URLs, Email, WhatsApp, Formspree Endpoint:** `src/data/siteConfig.ts`
-- **Add new verified certificates:** `src/data/certifications.ts`
-- **Add real projects & metrics:** `src/data/projects.ts`
-- **Update skill proficiency stages:** `src/data/skills.ts`
-- **Replace downloadable CV:** replace `public/Vyshnav-PV-Dio-Works-CV.pdf`
-
-## Local Development
-
-```bash
-pnpm install
+```sh
+pnpm install --frozen-lockfile
 pnpm dev
-```
-
-## Production Build & GitHub Pages Deployment
-
-```bash
 pnpm build
-pnpm deploy
+pnpm preview
 ```
 
-`pnpm deploy` builds and publishes the static `dist/` folder directly to the `gh-pages` branch.
+To rebuild and publish using a local authenticated Git checkout, run `pnpm deploy`.
 
----
+## Maintaining the portfolio
 
-© Dio Works — Vyshnav P V. Built without exposing credentials, tokens, or private data.
+- Profile details and verified links: `src/data/siteConfig.ts`
+- Case study briefs: `src/data/projects.ts`
+- Skill stages: `src/data/skills.ts`
+- Verified credentials: `src/data/certifications.ts`
+- CV: `public/Vyshnav-PV-Dio-Works-CV.pdf`
+- If publishing actual project files, add the deliverables, personal contribution and process evidence to the relevant case study. Separate concept work from real client results and avoid disclosing customer or employer data without permission.
+
+Direct professional contact information is currently private. Only the verified GitHub profile is shown.
+

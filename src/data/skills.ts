@@ -15,13 +15,6 @@ export interface SkillCategory {
   items: SkillItem[];
 }
 
-export const stageProgress: Record<SkillStage, number> = {
-  Practicing: 60,
-  Foundational: 42,
-  Exploring: 24,
-  Planned: 10,
-};
-
 export const skillCategories: SkillCategory[] = [
   {
     id: 'digital-marketing',
@@ -66,7 +59,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: 'WhatsApp marketing',
-        stage: 'Exploring',
+        stage: 'Foundational',
         note: 'Broadcast flows, catalog presentation, and direct-inquiry journeys.',
       },
       {

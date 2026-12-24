@@ -25,7 +25,7 @@ export function DigitalMarketingSection({ onSelectProject }: DigitalMarketingSec
       >
         <div className="max-w-2xl">
           <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-            04 / Digital Marketing
+            Digital Marketing
           </p>
           <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
             Strategy concepts &amp; research-first case studies.
@@ -37,7 +37,7 @@ export function DigitalMarketingSection({ onSelectProject }: DigitalMarketingSec
         </div>
 
         <div className="mt-10 grid gap-5 lg:grid-cols-3">
-          {marketingItems.map((item, idx) => {
+          {marketingItems.map((item) => {
             const Icon = iconByProject[item.id] ?? TrendingUp;
             return (
               <button
@@ -50,9 +50,6 @@ export function DigitalMarketingSection({ onSelectProject }: DigitalMarketingSec
                   <div className="flex items-center justify-between">
                     <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-[#18181D] text-[#FF5A1F]">
                       <Icon className="h-5 w-5" aria-hidden="true" />
-                    </span>
-                    <span className="font-[family-name:var(--font-mono)] text-[11px] text-zinc-500">
-                      STUDY 0{idx + 1}
                     </span>
                   </div>
 
@@ -68,7 +65,7 @@ export function DigitalMarketingSection({ onSelectProject }: DigitalMarketingSec
 
                 <div className="mt-6 flex items-center justify-between border-t border-white/[0.07] pt-4">
                   <span className="font-[family-name:var(--font-mono)] text-[11px] text-zinc-400">
-                    {item.deliverables.length} deliverables mapped
+                    {item.deliverables.length} planned deliverables
                   </span>
                   <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF5A1F]">
                     Open Case
@@ -85,7 +82,7 @@ export function DigitalMarketingSection({ onSelectProject }: DigitalMarketingSec
 
         {/* Strategy discipline bar */}
         <div className="mt-6 rounded-xl border border-dashed border-white/12 bg-[#0D0D10] p-5 text-sm text-zinc-400">
-          <span className="font-semibold text-white">No fabricated stats policy:</span> These studies
+          <span className="font-semibold text-white">Concept studies:</span> These briefs
           focus on process, structure, and strategic reasoning. Live campaign results, spend, and
           conversion data will only be published after real verified projects.
         </div>

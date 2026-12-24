@@ -13,14 +13,13 @@ export function CertificationsSection() {
       >
         <div className="max-w-2xl">
           <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-            07 / Certifications
+            Certifications
           </p>
           <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
-            Verified credentials added as earned.
+            Learning & certification roadmap.
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
-            I only list verified certificates with proof links once completed. Below is my active
-            certification tracker — no placeholder badges pretending to be earned credentials.
+            I am completing my diploma coursework and planning further certifications in advertising, measurement and search. Credentials will be listed with verification once earned.
           </p>
         </div>
 
@@ -83,7 +82,7 @@ export function CertificationsSection() {
                   </a>
                 ) : (
                   <p className="mt-5 border-t border-white/[0.06] pt-3 font-[family-name:var(--font-mono)] text-[10px] text-zinc-500">
-                    Pending verification link
+                    No credential claimed yet
                   </p>
                 )}
               </div>

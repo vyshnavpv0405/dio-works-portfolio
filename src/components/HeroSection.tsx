@@ -20,7 +20,7 @@ export function HeroSection() {
             <div className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-white/10 bg-[#111114]/90 px-3.5 py-1.5 text-xs text-zinc-300">
               <span className="h-2 w-2 rounded-full bg-[#FF5A1F]" aria-hidden="true" />
               <span className="font-[family-name:var(--font-mono)] tracking-tight">
-                Aspiring Digital Marketer
+                Digital Marketing &amp; Creative
               </span>
               <span className="text-zinc-600" aria-hidden="true">•</span>
               <span className="inline-flex items-center gap-1 text-zinc-400">
@@ -30,30 +30,30 @@ export function HeroSection() {
             </div>
 
             <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl lg:text-[4.15rem] lg:leading-[1.04]">
-              Creative thinking meets{' '}
-              <span className="text-[#FF5A1F]">digital strategy.</span>
+              I’m Vyshnav P V.{' '}
+              <span className="text-[#FF5A1F]">Marketing meets creative.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-              I’m <strong className="font-semibold text-white">{siteConfig.ownerName}</strong>, building{' '}
-              <strong className="font-semibold text-white">{siteConfig.brandName}</strong> from Kerala, India.
-              As an aspiring digital and performance marketing professional, I combine foundational marketing
-              strategy with hands-on practice in graphic design and short-form video editing.
+              I’m building <strong className="font-semibold text-white">{siteConfig.brandName}</strong> as a marketing-focused creative portfolio.
+              My background in customer-facing retail sales and ongoing diploma training shapes how I approach content, visual design, and digital strategy.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-md bg-[#FF5A1F] px-5 py-3 text-sm font-semibold text-white transition-all hover:bg-[#FF713E]"
+                className="inline-flex items-center gap-2 rounded-md bg-[#FF5A1F] px-5 py-3 text-sm font-semibold text-[#09090B] transition-all hover:bg-[#FF713E]"
               >
-                Explore Practice Work
+                Explore My Work
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
-                href="#contact"
+                href={siteConfig.githubUrl}
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-md border border-white/15 bg-[#111114] px-5 py-3 text-sm font-semibold text-zinc-100 transition-colors hover:border-white/30 hover:bg-[#19191E]"
               >
-                Start a Conversation
+                View GitHub Profile
               </a>
               <a
                 href={`${baseUrl}${siteConfig.resumePath}`}
@@ -69,21 +69,21 @@ export function HeroSection() {
             <dl className="mt-12 grid max-w-xl grid-cols-3 gap-5 border-t border-white/[0.08] pt-7">
               <div>
                 <dt className="font-[family-name:var(--font-mono)] text-[11px] uppercase tracking-wider text-zinc-500">
-                  Stage
+                  Training
                 </dt>
-                <dd className="mt-1.5 text-sm font-semibold text-white">Beginner / Growing</dd>
+                <dd className="mt-1.5 text-sm font-semibold text-white">Diploma in Progress</dd>
               </div>
               <div>
                 <dt className="font-[family-name:var(--font-mono)] text-[11px] uppercase tracking-wider text-zinc-500">
-                  Core Focus
+                  Background
                 </dt>
-                <dd className="mt-1.5 text-sm font-semibold text-white">Marketing + Creative</dd>
+                <dd className="mt-1.5 text-sm font-semibold text-white">Electronics Retail Sales</dd>
               </div>
               <div>
                 <dt className="font-[family-name:var(--font-mono)] text-[11px] uppercase tracking-wider text-zinc-500">
                   Goal
                 </dt>
-                <dd className="mt-1.5 text-sm font-semibold text-white">Performance Ads</dd>
+                <dd className="mt-1.5 text-sm font-semibold text-white">Performance Marketing</dd>
               </div>
             </dl>
           </div>
@@ -94,6 +94,7 @@ export function HeroSection() {
               <div className="relative overflow-hidden rounded-xl border border-white/[0.06] bg-zinc-950">
                 <img
                   src={`${baseUrl}images/brand-identity.jpg`}
+                  fetchPriority="high"
                   alt="Dio Works brand identity flat-lay featuring obsidian stationery, white grid card, and signal orange swatch"
                   className="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />

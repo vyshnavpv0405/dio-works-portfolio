@@ -20,14 +20,14 @@ export function App() {
   return (
     <div className="min-h-screen bg-[#09090B] text-[#F5F5F7]">
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HeroSection />
-        <AboutSection />
-        <SkillsSection />
-        <GraphicDesignSection onSelectProject={setSelectedProject} />
-        <DigitalMarketingSection onSelectProject={setSelectedProject} />
-        <VideoEditingSection onSelectProject={setSelectedProject} />
         <ProjectsSection onSelectProject={setSelectedProject} />
+        <AboutSection />
+        <DigitalMarketingSection onSelectProject={setSelectedProject} />
+        <GraphicDesignSection onSelectProject={setSelectedProject} />
+        <VideoEditingSection onSelectProject={setSelectedProject} />
+        <SkillsSection />
         <CertificationsSection />
         <ResumeSection />
         <ContactSection />

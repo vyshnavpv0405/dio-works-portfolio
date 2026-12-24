@@ -66,7 +66,7 @@ export function VideoEditingSection({ onSelectProject }: VideoEditingSectionProp
           {/* Right description + concept cards */}
           <div className="lg:col-span-6">
             <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-              05 / Video Editing
+              Video Editing
             </p>
             <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
               Short-form Reels &amp; promotional video concepts.

@@ -29,6 +29,11 @@
     letter-spacing: -0.025em;
   }
 
+  .reveal:focus-within {
+    opacity: 1;
+    transform: none;
+  }
+
   :focus-visible {
     outline: 2px solid #FF5A1F;
     outline-offset: 2px;
@@ -73,6 +78,7 @@
   html {
     scroll-behavior: auto;
   }
+  .animate-modal-in { animation: none; }
 }
 
 /* Modal animation */

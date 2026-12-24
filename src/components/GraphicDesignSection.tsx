@@ -23,7 +23,7 @@ export function GraphicDesignSection({ onSelectProject }: GraphicDesignSectionPr
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
             <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-              03 / Graphic Design
+              Graphic Design
             </p>
             <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
               Posters, brochures, visiting cards &amp; brand creatives.

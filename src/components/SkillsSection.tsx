@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { skillCategories, stageProgress, type SkillStage } from '../data/skills';
+import { skillCategories, type SkillStage } from '../data/skills';
 import { useReveal } from '../hooks/useReveal';
 
 const stageBadgeStyles: Record<SkillStage, string> = {
@@ -28,14 +28,13 @@ export function SkillsSection() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-              02 / Skills &amp; Roadmap
+              Skills &amp; Roadmap
             </p>
             <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
               Current capabilities vs. future specializations.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
-              Honest stage indicators show what I’m practicing today — and what sits on my upcoming
-              performance marketing roadmap. No inflated percentage scores.
+              Skills are grouped by current learning stage. Future topics are listed separately from hands-on practice.
             </p>
           </div>
 
@@ -54,18 +53,18 @@ export function SkillsSection() {
 
         {/* Category Tabs */}
         <div
-          role="tablist"
+          role="group"
           aria-label="Skill categories"
           className="mt-9 flex flex-wrap gap-2"
         >
           <button
             type="button"
-            role="tab"
-            aria-selected={selectedTab === 'all'}
+            
+            aria-pressed={selectedTab === 'all'}
             onClick={() => setSelectedTab('all')}
             className={`rounded-md border px-4 py-2 text-xs font-semibold transition-colors ${
               selectedTab === 'all'
-                ? 'border-[#FF5A1F] bg-[#FF5A1F] text-white'
+                ? 'border-[#FF5A1F] bg-[#FF5A1F] text-[#09090B]'
                 : 'border-white/10 bg-[#111114] text-zinc-300 hover:border-white/25 hover:text-white'
             }`}
           >
@@ -75,12 +74,12 @@ export function SkillsSection() {
             <button
               key={cat.id}
               type="button"
-              role="tab"
-              aria-selected={selectedTab === cat.id}
+              
+              aria-pressed={selectedTab === cat.id}
               onClick={() => setSelectedTab(cat.id)}
               className={`rounded-md border px-4 py-2 text-xs font-semibold transition-colors ${
                 selectedTab === cat.id
-                  ? 'border-[#FF5A1F] bg-[#FF5A1F] text-white'
+                  ? 'border-[#FF5A1F] bg-[#FF5A1F] text-[#09090B]'
                   : 'border-white/10 bg-[#111114] text-zinc-300 hover:border-white/25 hover:text-white'
               }`}
             >
@@ -119,7 +118,6 @@ export function SkillsSection() {
 
               <ul className="mt-5 grid gap-4 sm:grid-cols-2">
                 {category.items.map((skill) => {
-                  const pct = stageProgress[skill.stage];
                   return (
                     <li
                       key={skill.name}
@@ -139,21 +137,6 @@ export function SkillsSection() {
                           >
                             {skill.stage}
                           </span>
-                        </div>
-                        <div
-                          className="h-1 w-full overflow-hidden rounded-full bg-white/[0.06]"
-                          role="progressbar"
-                          aria-label={`${skill.name} proficiency stage: ${skill.stage}`}
-                          aria-valuenow={pct}
-                          aria-valuemin={0}
-                          aria-valuemax={100}
-                        >
-                          <div
-                            className={`h-full rounded-full transition-all duration-700 ${
-                              category.isFuture ? 'bg-zinc-500/70' : 'bg-[#FF5A1F]'
-                            }`}
-                            style={{ width: `${pct}%` }}
-                          />
                         </div>
                       </div>
                     </li>

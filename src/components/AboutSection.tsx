@@ -4,8 +4,8 @@ import { useReveal } from '../hooks/useReveal';
 const pillars = [
   {
     icon: UserCheck,
-    title: 'Honest Positioning',
-    text: 'I am at the beginning of my career — no inflated titles, no fake metrics. Everything here reflects real study, structured practice, and steady improvement.',
+    title: 'Customer-first Thinking',
+    text: 'My electronics retail sales experience involves understanding product needs, explaining features, and answering customer questions. That perspective is useful when creating marketing messages.' ,
   },
   {
     icon: Layers,
@@ -37,21 +37,17 @@ export function AboutSection() {
           {/* Left narrative */}
           <div className="lg:col-span-5">
             <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-              01 / About Me
+              About Me
             </p>
             <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
-              Learning by building, one disciplined project at a time.
+              From customer conversations to creative strategy.
             </h2>
             <p className="mt-5 text-sm leading-7 text-zinc-300 sm:text-base">
               I’m Vyshnav P V, the creator behind <span className="font-medium text-white">Dio Works</span>.
-              I’m currently developing foundational skills in digital marketing, graphic design, and
-              short-form video editing with a clear career ambition: becoming a dependable Digital Marketing
-              and Performance Marketing professional.
+              I have experience in customer-facing electronics retail and am currently pursuing a diploma in graphic design, video editing, and digital marketing. My goal is to become a marketing-focused creative specialist, with a longer-term focus on performance marketing.
             </p>
             <p className="mt-4 text-sm leading-7 text-zinc-400 sm:text-base">
-              Rather than waiting for a job title to start thinking like a marketer, I use concept projects
-              and practice audits to sharpen research habits, content strategy, visual hierarchy, and
-              storytelling. Every case study on this site is transparently labeled as practice or concept work.
+              My portfolio explores how audience needs, clear messaging, visual hierarchy, and a focused call to action come together. The case studies are learning briefs, not paid client campaigns.
             </p>
 
             {/* Compact learning timeline */}
@@ -65,7 +61,7 @@ export function AboutSection() {
                   <div>
                     <span className="font-semibold text-white">Now: </span>
                     <span className="text-zinc-400">
-                      Digital marketing fundamentals, content strategy, Canva, InDesign basics &amp; Reels editing.
+                      Canva and WhatsApp marketing coursework completed; Adobe InDesign fundamentals in progress.
                     </span>
                   </div>
                 </li>

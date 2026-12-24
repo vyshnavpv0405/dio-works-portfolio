@@ -34,14 +34,13 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-[#FF5A1F]">
-              06 / Project Archive
+              Project Archive
             </p>
             <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
-              Selected practice &amp; concept projects.
+              Selected creative &amp; marketing concepts.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
-              Browse by discipline. Each entry outlines the objective, intended audience,
-              process, deliverables, and honest takeaway.
+              Learning briefs and concept mockups organized by discipline. Each includes its objective, audience, proposed approach and deliverable scope.
             </p>
           </div>
           <p className="font-[family-name:var(--font-mono)] text-xs text-zinc-500">
@@ -61,7 +60,7 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
                 onClick={() => setActiveFilter(filter)}
                 className={`rounded-full border px-4 py-1.5 text-xs font-semibold transition-colors ${
                   active
-                    ? 'border-[#FF5A1F] bg-[#FF5A1F] text-white'
+                    ? 'border-[#FF5A1F] bg-[#FF5A1F] text-[#09090B]'
                     : 'border-white/10 bg-[#111114] text-zinc-300 hover:border-white/25 hover:text-white'
                 }`}
               >
